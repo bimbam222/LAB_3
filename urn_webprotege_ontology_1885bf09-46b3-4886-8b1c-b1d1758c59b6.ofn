@@ -1,0 +1,147 @@
+Prefix(:=<urn:webprotege:ontology:1885bf09-46b3-4886-8b1c-b1d1758c59b6#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+
+
+Ontology(<urn:webprotege:ontology:1885bf09-46b3-4886-8b1c-b1d1758c59b6>
+
+Declaration(Class(<http://webprotege.stanford.edu/R9YbTtSMbvsQOyGNLJkt167>))
+Declaration(Class(<http://webprotege.stanford.edu/RCVV0EKsRhV6V4SAj8NcfEg>))
+Declaration(Class(<http://webprotege.stanford.edu/RDQxA0sg0TNFmJbmLMo10jT>))
+Declaration(Class(:ActiveProject))
+Declaration(ObjectProperty(<http://webprotege.stanford.edu/R8j5VU6ZfJqNEY0LlHnGJ1t>))
+Declaration(ObjectProperty(<http://webprotege.stanford.edu/RBpVpSkpySs5vwG1DNW1lZ1>))
+Declaration(ObjectProperty(<http://webprotege.stanford.edu/RCsgrd4qMhuqkI3tCEDTlg4>))
+Declaration(DataProperty(<http://webprotege.stanford.edu/RCWqV1LGqj89pTqPyY3QCJb>))
+Declaration(DataProperty(<http://webprotege.stanford.edu/RCid9Y92VM1Nei5h0GJe3PJ>))
+Declaration(DataProperty(<http://webprotege.stanford.edu/RDH0ENF1xnEiWr6n2ZZR66b>))
+Declaration(NamedIndividual(<http://webprotege.stanford.edu/R9oupk39yWfqEKQ7v88hx7T>))
+Declaration(NamedIndividual(<http://webprotege.stanford.edu/RBtpSUm7K9FUdogrcdvAf15>))
+Declaration(NamedIndividual(<http://webprotege.stanford.edu/RBvgYnTVE0fT24qwNDkB56r>))
+Declaration(NamedIndividual(<http://webprotege.stanford.edu/ROOZhYQcf8pRe4s9xdy4i2>))
+Declaration(NamedIndividual(<http://webprotege.stanford.edu/RVh3DV7kE4j1BrBezpVh7V>))
+Declaration(NamedIndividual(<http://webprotege.stanford.edu/Rc1IICTriXaSVWF6L4ipJz>))
+Declaration(AnnotationProperty(<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled>))
+Declaration(Datatype(xsd:date))
+
+############################
+#   Object Properties
+############################
+
+# Object Property: <http://webprotege.stanford.edu/R8j5VU6ZfJqNEY0LlHnGJ1t> (hasTask)
+
+AnnotationAssertion(rdfs:label <http://webprotege.stanford.edu/R8j5VU6ZfJqNEY0LlHnGJ1t> "hasTask")
+SubObjectPropertyOf(<http://webprotege.stanford.edu/R8j5VU6ZfJqNEY0LlHnGJ1t> owl:topObjectProperty)
+ObjectPropertyDomain(<http://webprotege.stanford.edu/R8j5VU6ZfJqNEY0LlHnGJ1t> <http://webprotege.stanford.edu/RDQxA0sg0TNFmJbmLMo10jT>)
+ObjectPropertyRange(<http://webprotege.stanford.edu/R8j5VU6ZfJqNEY0LlHnGJ1t> <http://webprotege.stanford.edu/R9YbTtSMbvsQOyGNLJkt167>)
+
+# Object Property: <http://webprotege.stanford.edu/RBpVpSkpySs5vwG1DNW1lZ1> (assignedTo)
+
+AnnotationAssertion(rdfs:label <http://webprotege.stanford.edu/RBpVpSkpySs5vwG1DNW1lZ1> "assignedTo")
+SubObjectPropertyOf(<http://webprotege.stanford.edu/RBpVpSkpySs5vwG1DNW1lZ1> owl:topObjectProperty)
+ObjectPropertyDomain(<http://webprotege.stanford.edu/RBpVpSkpySs5vwG1DNW1lZ1> <http://webprotege.stanford.edu/R9YbTtSMbvsQOyGNLJkt167>)
+ObjectPropertyRange(<http://webprotege.stanford.edu/RBpVpSkpySs5vwG1DNW1lZ1> <http://webprotege.stanford.edu/RCVV0EKsRhV6V4SAj8NcfEg>)
+
+# Object Property: <http://webprotege.stanford.edu/RCsgrd4qMhuqkI3tCEDTlg4> (involvedIn)
+
+AnnotationAssertion(rdfs:label <http://webprotege.stanford.edu/RCsgrd4qMhuqkI3tCEDTlg4> "involvedIn")
+SubObjectPropertyOf(<http://webprotege.stanford.edu/RCsgrd4qMhuqkI3tCEDTlg4> owl:topObjectProperty)
+ObjectPropertyDomain(<http://webprotege.stanford.edu/RCsgrd4qMhuqkI3tCEDTlg4> <http://webprotege.stanford.edu/RCVV0EKsRhV6V4SAj8NcfEg>)
+ObjectPropertyRange(<http://webprotege.stanford.edu/RCsgrd4qMhuqkI3tCEDTlg4> <http://webprotege.stanford.edu/RDQxA0sg0TNFmJbmLMo10jT>)
+
+
+############################
+#   Data Properties
+############################
+
+# Data Property: <http://webprotege.stanford.edu/RCWqV1LGqj89pTqPyY3QCJb> (performerName)
+
+AnnotationAssertion(rdfs:label <http://webprotege.stanford.edu/RCWqV1LGqj89pTqPyY3QCJb> "performerName")
+SubDataPropertyOf(<http://webprotege.stanford.edu/RCWqV1LGqj89pTqPyY3QCJb> owl:topDataProperty)
+DataPropertyDomain(<http://webprotege.stanford.edu/RCWqV1LGqj89pTqPyY3QCJb> <http://webprotege.stanford.edu/RCVV0EKsRhV6V4SAj8NcfEg>)
+DataPropertyRange(<http://webprotege.stanford.edu/RCWqV1LGqj89pTqPyY3QCJb> xsd:string)
+
+# Data Property: <http://webprotege.stanford.edu/RCid9Y92VM1Nei5h0GJe3PJ> (dueDate)
+
+AnnotationAssertion(rdfs:label <http://webprotege.stanford.edu/RCid9Y92VM1Nei5h0GJe3PJ> "dueDate")
+SubDataPropertyOf(<http://webprotege.stanford.edu/RCid9Y92VM1Nei5h0GJe3PJ> owl:topDataProperty)
+DataPropertyDomain(<http://webprotege.stanford.edu/RCid9Y92VM1Nei5h0GJe3PJ> <http://webprotege.stanford.edu/R9YbTtSMbvsQOyGNLJkt167>)
+DataPropertyRange(<http://webprotege.stanford.edu/RCid9Y92VM1Nei5h0GJe3PJ> xsd:dateTime)
+
+# Data Property: <http://webprotege.stanford.edu/RDH0ENF1xnEiWr6n2ZZR66b> (projectName)
+
+AnnotationAssertion(rdfs:label <http://webprotege.stanford.edu/RDH0ENF1xnEiWr6n2ZZR66b> "projectName")
+SubDataPropertyOf(<http://webprotege.stanford.edu/RDH0ENF1xnEiWr6n2ZZR66b> owl:topDataProperty)
+DataPropertyDomain(<http://webprotege.stanford.edu/RDH0ENF1xnEiWr6n2ZZR66b> <http://webprotege.stanford.edu/RDQxA0sg0TNFmJbmLMo10jT>)
+DataPropertyRange(<http://webprotege.stanford.edu/RDH0ENF1xnEiWr6n2ZZR66b> xsd:string)
+
+
+
+############################
+#   Classes
+############################
+
+# Class: <http://webprotege.stanford.edu/R9YbTtSMbvsQOyGNLJkt167> (Task)
+
+AnnotationAssertion(rdfs:label <http://webprotege.stanford.edu/R9YbTtSMbvsQOyGNLJkt167> "Task")
+
+# Class: <http://webprotege.stanford.edu/RCVV0EKsRhV6V4SAj8NcfEg> (Performer)
+
+AnnotationAssertion(rdfs:label <http://webprotege.stanford.edu/RCVV0EKsRhV6V4SAj8NcfEg> "Performer")
+
+# Class: <http://webprotege.stanford.edu/RDQxA0sg0TNFmJbmLMo10jT> (Project)
+
+AnnotationAssertion(rdfs:label <http://webprotege.stanford.edu/RDQxA0sg0TNFmJbmLMo10jT> "Project")
+
+
+############################
+#   Named Individuals
+############################
+
+# Individual: <http://webprotege.stanford.edu/R9oupk39yWfqEKQ7v88hx7T> (Task2)
+
+AnnotationAssertion(rdfs:label <http://webprotege.stanford.edu/R9oupk39yWfqEKQ7v88hx7T> "Task2")
+ClassAssertion(<http://webprotege.stanford.edu/R9YbTtSMbvsQOyGNLJkt167> <http://webprotege.stanford.edu/R9oupk39yWfqEKQ7v88hx7T>)
+ObjectPropertyAssertion(<http://webprotege.stanford.edu/RBpVpSkpySs5vwG1DNW1lZ1> <http://webprotege.stanford.edu/R9oupk39yWfqEKQ7v88hx7T> <http://webprotege.stanford.edu/Rc1IICTriXaSVWF6L4ipJz>)
+DataPropertyAssertion(<http://webprotege.stanford.edu/RCid9Y92VM1Nei5h0GJe3PJ> <http://webprotege.stanford.edu/R9oupk39yWfqEKQ7v88hx7T> "2025-10-24T00:00:00"^^xsd:dateTime)
+
+# Individual: <http://webprotege.stanford.edu/RBtpSUm7K9FUdogrcdvAf15> (Task1)
+
+AnnotationAssertion(rdfs:label <http://webprotege.stanford.edu/RBtpSUm7K9FUdogrcdvAf15> "Task1")
+ClassAssertion(<http://webprotege.stanford.edu/R9YbTtSMbvsQOyGNLJkt167> <http://webprotege.stanford.edu/RBtpSUm7K9FUdogrcdvAf15>)
+ObjectPropertyAssertion(<http://webprotege.stanford.edu/RBpVpSkpySs5vwG1DNW1lZ1> <http://webprotege.stanford.edu/RBtpSUm7K9FUdogrcdvAf15> <http://webprotege.stanford.edu/RBvgYnTVE0fT24qwNDkB56r>)
+DataPropertyAssertion(<http://webprotege.stanford.edu/RCid9Y92VM1Nei5h0GJe3PJ> <http://webprotege.stanford.edu/RBtpSUm7K9FUdogrcdvAf15> "2025-07-25T00:00:00"^^xsd:dateTime)
+
+# Individual: <http://webprotege.stanford.edu/RBvgYnTVE0fT24qwNDkB56r> (Performer1)
+
+AnnotationAssertion(rdfs:label <http://webprotege.stanford.edu/RBvgYnTVE0fT24qwNDkB56r> "Performer1")
+ClassAssertion(<http://webprotege.stanford.edu/RCVV0EKsRhV6V4SAj8NcfEg> <http://webprotege.stanford.edu/RBvgYnTVE0fT24qwNDkB56r>)
+DataPropertyAssertion(<http://webprotege.stanford.edu/RCWqV1LGqj89pTqPyY3QCJb> <http://webprotege.stanford.edu/RBvgYnTVE0fT24qwNDkB56r> "Иван Иванов")
+
+# Individual: <http://webprotege.stanford.edu/ROOZhYQcf8pRe4s9xdy4i2> (Project2)
+
+AnnotationAssertion(rdfs:label <http://webprotege.stanford.edu/ROOZhYQcf8pRe4s9xdy4i2> "Project2")
+ClassAssertion(<http://webprotege.stanford.edu/RDQxA0sg0TNFmJbmLMo10jT> <http://webprotege.stanford.edu/ROOZhYQcf8pRe4s9xdy4i2>)
+ObjectPropertyAssertion(<http://webprotege.stanford.edu/R8j5VU6ZfJqNEY0LlHnGJ1t> <http://webprotege.stanford.edu/ROOZhYQcf8pRe4s9xdy4i2> <http://webprotege.stanford.edu/R9oupk39yWfqEKQ7v88hx7T>)
+DataPropertyAssertion(<http://webprotege.stanford.edu/RDH0ENF1xnEiWr6n2ZZR66b> <http://webprotege.stanford.edu/ROOZhYQcf8pRe4s9xdy4i2> "Курсовая работа")
+
+# Individual: <http://webprotege.stanford.edu/RVh3DV7kE4j1BrBezpVh7V> (Project1)
+
+AnnotationAssertion(rdfs:label <http://webprotege.stanford.edu/RVh3DV7kE4j1BrBezpVh7V> "Project1")
+ClassAssertion(<http://webprotege.stanford.edu/RDQxA0sg0TNFmJbmLMo10jT> <http://webprotege.stanford.edu/RVh3DV7kE4j1BrBezpVh7V>)
+ObjectPropertyAssertion(<http://webprotege.stanford.edu/R8j5VU6ZfJqNEY0LlHnGJ1t> <http://webprotege.stanford.edu/RVh3DV7kE4j1BrBezpVh7V> <http://webprotege.stanford.edu/RBtpSUm7K9FUdogrcdvAf15>)
+DataPropertyAssertion(<http://webprotege.stanford.edu/RDH0ENF1xnEiWr6n2ZZR66b> <http://webprotege.stanford.edu/RVh3DV7kE4j1BrBezpVh7V> "Дипломный проект")
+
+# Individual: <http://webprotege.stanford.edu/Rc1IICTriXaSVWF6L4ipJz> (Performer2)
+
+AnnotationAssertion(rdfs:label <http://webprotege.stanford.edu/Rc1IICTriXaSVWF6L4ipJz> "Performer2")
+ClassAssertion(<http://webprotege.stanford.edu/RCVV0EKsRhV6V4SAj8NcfEg> <http://webprotege.stanford.edu/Rc1IICTriXaSVWF6L4ipJz>)
+DataPropertyAssertion(<http://webprotege.stanford.edu/RCWqV1LGqj89pTqPyY3QCJb> <http://webprotege.stanford.edu/Rc1IICTriXaSVWF6L4ipJz> "Мария Иванова")
+
+
+DLSafeRule(Annotation(<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean) Annotation(rdfs:comment "") Annotation(rdfs:label "Rule1") Body(ClassAtom(<http://webprotege.stanford.edu/R9YbTtSMbvsQOyGNLJkt167> Variable(:t)) ObjectPropertyAtom(<http://webprotege.stanford.edu/RBpVpSkpySs5vwG1DNW1lZ1> Variable(:t) Variable(:p)) ObjectPropertyAtom(<http://webprotege.stanford.edu/R8j5VU6ZfJqNEY0LlHnGJ1t> Variable(:pr) Variable(:t)))Head(ObjectPropertyAtom(<http://webprotege.stanford.edu/RCsgrd4qMhuqkI3tCEDTlg4> Variable(:p) Variable(:pr))))
+DLSafeRule(Annotation(<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean) Annotation(rdfs:comment "") Annotation(rdfs:label "Rule2") Body(ClassAtom(<http://webprotege.stanford.edu/RDQxA0sg0TNFmJbmLMo10jT> Variable(:pr)) ObjectPropertyAtom(<http://webprotege.stanford.edu/R8j5VU6ZfJqNEY0LlHnGJ1t> Variable(:pr) Variable(:t)) DataPropertyAtom(<http://webprotege.stanford.edu/RCid9Y92VM1Nei5h0GJe3PJ> Variable(:t) Variable(:date)) BuiltInAtom(<http://www.w3.org/2003/11/swrlb#greaterThan> Variable(:date) "2025-07-25"^^xsd:date))Head(ClassAtom(:ActiveProject Variable(:pr))))
+)
